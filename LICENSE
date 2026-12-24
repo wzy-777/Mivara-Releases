@@ -1,0 +1,11 @@
+Copyright (c) 2026 wzy-777. All rights reserved.
+
+This repository contains the source of the Mivara product website
+(HTML, CSS, JavaScript, images and documentation). It is not released
+under an open-source license; all rights are reserved.
+
+The Mivara application itself is a separate project:
+https://github.com/wzy-777/Mivara
+Its source is distributed under the MIT License. Its sender and receiver
+binaries link FFmpeg and are therefore distributed under
+GPL-3.0-or-later.
