@@ -2,7 +2,7 @@
 
 > [Docs index](../README.md) · [Back to README](../../README_EN.md) · [中文](../zh/building.md)
 
-This page covers Mivara's system requirements, installing the official Windows and Linux packages, and verifying and updating them. Mivara is closed-source software; no public source code or source build is provided. Installing the virtual display driver required by extend mode is covered in [Virtual Display Driver](virtual-display.md).
+This page covers Mivara's system requirements, installing the official Windows and Linux packages, verifying and updating them, and building from source. Mivara is open-source software licensed under **AGPL-3.0-or-later**; the source code is at the [GitHub repository](https://github.com/wzy-777/Mivara). Installing the virtual display driver required by extend mode is covered in [Virtual Display Driver](virtual-display.md).
 
 ## Requirements
 
@@ -13,7 +13,7 @@ This page covers Mivara's system requirements, installing the official Windows a
 
 - `sender` and `app` embed a `requireAdministrator` manifest and need one UAC confirmation at launch; `receiver` does not run elevated.
 - Extend mode relies on the Windows virtual display driver (MttVDD), offered by the installer; see [Virtual Display Driver](virtual-display.md).
-- No official macOS release or source build is provided.
+- No official macOS release is provided; see [Building from source](#building-from-source).
 
 ## Windows installation
 
@@ -67,3 +67,16 @@ sudo ./install.sh     # or install to /usr/local
 - If GitHub is unreachable, the updater falls back to the Gitee release attachments or the `mivara.link/downloads/` mirror.
 - For manual downloads, trust the checksums and signed manifest in the release repository; all fixed-name assets and `latest.json` come from the same release.
 - See [SECURITY.md](../../SECURITY.md) for safe-use guidance and connection authorization; see [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md) for third-party components and licenses.
+
+## Building from source
+
+Mivara is open source under AGPL-3.0-or-later; the complete source is at <https://github.com/wzy-777/Mivara>. You need a C++17 toolchain (g++) and GNU make; on Linux run `make install-deps` first to install SDL2, SDL2_ttf and other dependencies; on Windows build from an MSYS2 MinGW64 shell.
+
+```bash
+git clone https://github.com/wzy-777/Mivara.git
+cd Mivara
+make fetch-ffmpeg   # download the pinned LGPL FFmpeg shared build into tmp/ffmpeg-lgpl
+make                # build bin/sender, bin/receiver, bin/app
+```
+
+The default build uses portable compiler flags and writes the binaries to `bin/`; `make check` verifies the build environment and sources. Do not build binaries for distribution with `make NATIVE=1` (it tunes for the host CPU and may crash with an illegal instruction on other machines).

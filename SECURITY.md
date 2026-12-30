@@ -6,19 +6,19 @@ Mivara（幻屏）是一个仅限局域网使用的投屏工具。本文说明�
 
 ## Supported Versions / 支持版本
 
-Security fixes are provided for the latest **0.15.x** release line only. Older releases receive no fixes; upgrade to the latest release before reporting an issue.
+Security fixes are provided for the latest **1.0.x** release line only. Older releases receive no fixes; upgrade to the latest release before reporting an issue.
 
-仅对最新的 **0.15.x** 版本线提供安全修复。更早的版本不再修复；报告问题前请先升级到最新版本。
+仅对最新的 **1.0.x** 版本线提供安全修复。更早的版本不再修复；报告问题前请先升级到最新版本。
 
 ## Reporting a Vulnerability / 报告漏洞
 
-Please use **GitHub private vulnerability reporting** (Security Advisories) on the public release repository at <https://github.com/wzy-777/Mivara-Releases/security/advisories/new>. This keeps the report private until a fix is available.
+Please use **GitHub private vulnerability reporting** (Security Advisories) on the source repository at <https://github.com/wzy-777/Mivara/security/advisories/new>. This keeps the report private until a fix is available.
 
-请优先使用公开发布仓库的 GitHub **私密漏洞报告**（Security Advisories）：<https://github.com/wzy-777/Mivara-Releases/security/advisories/new>。修复发布前，报告内容保持私密。
+请优先使用源码仓库的 GitHub **私密漏洞报告**（Security Advisories）：<https://github.com/wzy-777/Mivara/security/advisories/new>。修复发布前，报告内容保持私密。
 
-If private reporting is unavailable, open a regular [issue](https://github.com/wzy-777/Mivara-Releases/issues) that says a private channel is needed — **without exploit details, steps to reproduce, or proof-of-concept code**.
+If private reporting is unavailable, open a regular [issue](https://github.com/wzy-777/Mivara/issues) that says a private channel is needed — **without exploit details, steps to reproduce, or proof-of-concept code**.
 
-如果无法使用私密报告，请开一个普通 [issue](https://github.com/wzy-777/Mivara-Releases/issues) 说明需要私密沟通渠道即可——**不要在 issue 中包含利用细节、复现步骤或 PoC 代码**。
+如果无法使用私密报告，请开一个普通 [issue](https://github.com/wzy-777/Mivara/issues) 说明需要私密沟通渠道即可——**不要在 issue 中包含利用细节、复现步骤或 PoC 代码**。
 
 - We aim to acknowledge a report within **7 days**.
 - We aim to fix or publicly disclose the issue within **90 days** of acknowledgement.

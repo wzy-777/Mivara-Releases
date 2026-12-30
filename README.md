@@ -2,9 +2,9 @@
 
 **Mivara（幻屏）官方公开发布仓库** · Official public release repository for Mivara
 
-Mivara 是免费使用的**闭源专有软件**，源代码不公开。本仓库存放可直接下载的发布产物：Windows 安装包、Linux 安装包、校验和、带 Ed25519 签名的更新清单（`latest.json` / `latest.json.minisig`），以及 Gitee 附件定位表，并附带用户文档与许可证文本。许可证见 [LICENSE](https://github.com/wzy-777/Mivara-Releases/blob/main/LICENSE)。
+Mivara 是免费开源的**跨平台局域网投屏工具**，以 [AGPL-3.0-or-later](LICENSE) 许可发布，源代码见 [wzy-777/Mivara](https://github.com/wzy-777/Mivara)。本仓库存放可直接下载的发布产物：Windows 安装包、Linux 安装包、校验和、带 Ed25519 签名的更新清单（`latest.json` / `latest.json.minisig`），以及 Gitee 附件定位表，并附带用户文档与许可证文本。许可证见 [LICENSE](https://github.com/wzy-777/Mivara-Releases/blob/main/LICENSE)。
 
-Mivara is free-to-use **proprietary, closed-source software**; the source code is not published. This repository hosts the release artifacts (Windows installer, Linux packages, checksums, the Ed25519-signed update manifest and the Gitee attachment locator map) together with user documentation and license texts. See [LICENSE](https://github.com/wzy-777/Mivara-Releases/blob/main/LICENSE).
+Mivara is free, open-source **cross-platform LAN screen-mirroring software** licensed under [AGPL-3.0-or-later](LICENSE); the source code is at [wzy-777/Mivara](https://github.com/wzy-777/Mivara). This repository hosts the release artifacts (Windows installer, Linux packages, checksums, the Ed25519-signed update manifest and the Gitee attachment locator map) together with user documentation and license texts. See [LICENSE](https://github.com/wzy-777/Mivara-Releases/blob/main/LICENSE).
 
 ## 下载 · Downloads
 

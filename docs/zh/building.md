@@ -2,7 +2,7 @@
 
 > [文档索引](../README.md) · [返回 README](../../README.md) · [English](../en/building.md)
 
-本页说明 Mivara 的系统要求、Windows 与 Linux 官方安装包的安装步骤，以及安装包校验与更新方式。Mivara 为闭源软件，不提供公开源代码或源码构建。扩展模式所需的虚拟显示器驱动安装见[虚拟显示器驱动](virtual-display.md)。
+本页说明 Mivara 的系统要求、Windows 与 Linux 官方安装包的安装步骤、安装包校验与更新方式，以及从源码构建的方法。Mivara 是采用 **AGPL-3.0-or-later** 许可的开源软件，源代码见 [GitHub 仓库](https://github.com/wzy-777/Mivara)。扩展模式所需的虚拟显示器驱动安装见[虚拟显示器驱动](virtual-display.md)。
 
 ## 环境要求
 
@@ -13,7 +13,7 @@
 
 - `sender` 与 `app` 内嵌 `requireAdministrator` 清单，启动时需确认一次 UAC；`receiver` 不需要管理员权限。
 - 扩展模式依赖 Windows 虚拟显示器驱动（MttVDD），安装器默认提供；详见[虚拟显示器驱动](virtual-display.md)。
-- 官方不提供 macOS 发行版，也不提供源码构建。
+- 官方不提供 macOS 发行版；源码构建见[从源码构建](#从源码构建)。
 
 ## Windows 安装
 
@@ -67,3 +67,16 @@ sudo ./install.sh     # 或安装到 /usr/local
 - 如果 GitHub 不可达，会回退到 Gitee 发行版附件或 `mivara.link/downloads/` 镜像。
 - 手动下载时请以发布仓库中的校验和与签名清单为准；所有固定名资产和 `latest.json` 都由同一次发布生成。
 - 安全使用与连接授权说明见 [SECURITY.md](../../SECURITY.md)；第三方组件与许可证见 [THIRD-PARTY-NOTICES.md](../../THIRD-PARTY-NOTICES.md)。
+
+## 从源码构建
+
+Mivara 以 AGPL-3.0-or-later 开源，完整源码见 <https://github.com/wzy-777/Mivara>。需要 C++17 工具链（g++）与 GNU make；Linux 可先运行 `make install-deps` 安装 SDL2、SDL2_ttf 等依赖，Windows 请在 MSYS2 MinGW64 环境中构建。
+
+```bash
+git clone https://github.com/wzy-777/Mivara.git
+cd Mivara
+make fetch-ffmpeg   # 下载固定版本的 LGPL FFmpeg 共享库到 tmp/ffmpeg-lgpl
+make                # 生成 bin/sender、bin/receiver、bin/app
+```
+
+默认构建使用可移植编译参数，产物输出到 `bin/`；`make check` 可做环境与源码自检。不要用 `make NATIVE=1` 构建对外分发的二进制（它按本机 CPU 调优，可能在其他机器上触发非法指令而崩溃）。

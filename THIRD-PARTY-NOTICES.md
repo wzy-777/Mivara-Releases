@@ -1,8 +1,8 @@
 # Third-party notices / 第三方组件声明
 
-Mivara (幻屏) is proprietary software — see [LICENSE](LICENSE). This file lists the third-party components bundled with or linked into Mivara's binaries and installer. It does not change, replace or extend the licenses of those components; each component remains under its own terms.
+Mivara (幻屏) is free and open-source software licensed under AGPL-3.0-or-later — see [LICENSE](LICENSE). This file lists the third-party components bundled with or linked into Mivara's binaries and installer. It does not change, replace or extend the licenses of those components; each component remains under its own terms.
 
-Mivara（幻屏）为专有软件，详见 [LICENSE](LICENSE)。本文件列出随 Mivara 二进制或安装包分发、或与其链接的第三方组件。本文件不改变、不替代也不扩展这些组件自身的许可条款，各组件仍适用其各自的许可证。
+Mivara（幻屏）是采用 AGPL-3.0-or-later 许可的开源软件，详见 [LICENSE](LICENSE)。本文件列出随 Mivara 二进制或安装包分发、或与其链接的第三方组件。本文件不改变、不替代也不扩展这些组件自身的许可条款，各组件仍适用其各自的许可证。
 
 ## FFmpeg (libavcodec / libavutil / libswscale) / FFmpeg
 
